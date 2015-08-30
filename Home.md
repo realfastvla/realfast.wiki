@@ -6,7 +6,7 @@ Welcome to the realfast wiki!
 - 20 s scan should be ready in about 1 hour.
 - 1.8 ms/image, as expected for 512 pix images.
 - for all dms/dts, one node can process 8min of data per day and keep up.
-— 24 nodes can process 3.4 hours per day and keep up.
+- 24 nodes can process 3.4 hours per day and keep up.
 
 ## FAQ
 
