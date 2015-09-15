@@ -36,6 +36,10 @@ Welcome to the realfast wiki!
 - for all dms/dts, one node can process 8min of data per day and keep up.
 - 24 nodes can process 3.4 hours per day and keep up.
 
+## Things to watch for
+
+- Restarting workers (`supervisorctl restart workers:work1`) will produce multiple rq workers on the node. Must go and kill manually (`ssh cbe-node-01 pkill rq`).
+
 ## FAQ
 
 Q. Why does my job fail with "ValueError: could not broadcast input array from shape (3990,300,256,2) into shape (3990,325,256,2)"?
