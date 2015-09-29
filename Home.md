@@ -39,6 +39,7 @@ Welcome to the realfast wiki!
 ## Things to watch for
 
 - Restarting workers (`supervisorctl restart workers:work1`) will produce multiple rq workers on the node. Must go and kill manually (`ssh cbe-node-01 pkill rq`).
+- DO NOT RESTART WORKERS WHILE DATA IS PROCESSING OR WHILE MCAF MONITOR IS RUNNING. This will cause loss of data and incomplete segments aggregation.
 
 ## FAQ
 
