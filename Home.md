@@ -1,4 +1,4 @@
-(realfast_white.png)
+(realfast_black.png)
 
 # Home page for the realfast project
 ## Real-time, commensal fast transient survey system at the VLA
