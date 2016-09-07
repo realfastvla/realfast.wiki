@@ -16,7 +16,7 @@ Martin, James, Bryan B., Brian G., Sanjay, Chris M., K Scott, Casey, Geoff, Sara
 
 ### Morning: Define the plan
 - 09:00-09:30 - Proposal summary (what is promised?)
-- 09:30-11:00 - Resources (what solutions exist?)
+- 09:30-11:00 - Resources (what solutions and resources exist?)
 - 11:00-12:00 - Growth and contingency planning (what other resources do/might we need?)
 
 ### Afternoon: Pitch the plan
