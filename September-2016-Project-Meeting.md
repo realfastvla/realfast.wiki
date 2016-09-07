@@ -12,6 +12,8 @@ End-to-end planning for implementation of the realfast project. This will cover 
 ## Invited
 Martin, James, Bryan B., Brian G., Sanjay, Chris M., K Scott, Casey, Geoff, Sarah, Paul, Joe L., Shakeh, Michael R., Rich M., Demian, Hichem
 
+AOC Room 280 reserved. Call in info: ...
+
 ## Schedule
 
 ### Morning: Define the plan
