@@ -10,7 +10,7 @@ End-to-end planning for implementation of the realfast project. This will cover 
 - define highest priority modes for commissioning
 
 ## Invited
-Martin, James, Bryan B., Brian G., Sanjay, Chris M., K Scott, Casey, Geoff, Sarah, Paul, Joe L., Shakeh, Michael R.
+Martin, James, Bryan B., Brian G., Sanjay, Chris M., K Scott, Casey, Geoff, Sarah, Paul, Joe L., Shakeh, Michael R., Rich M., Demian, Hichem
 
 ## Schedule
 
@@ -20,6 +20,6 @@ Martin, James, Bryan B., Brian G., Sanjay, Chris M., K Scott, Casey, Geoff, Sara
 - 11:00-12:00 - Growth and contingency planning (what other resources do/might we need?)
 
 ### Afternoon: Pitch the plan
-- 13:30-15:30 - Architecture discussion with James, Martin, K Scott
-- 15:30-16:00 - Project management discussion with Chris M.
-- 16:00-17:00 - Write up (and overflow time)
+- 13:30-15:30 - Architecture and interfaces discussion (James, Martin, K Scott, Rich M., Brian G., Hichem)
+- 15:30-16:30 - Project management discussion (Chris M., Brian G., Demian, Hichem)
+- 16:30-17:00 - Write up and overflow time
