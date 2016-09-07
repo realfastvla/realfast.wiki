@@ -10,11 +10,13 @@ End-to-end planning for implementation of the realfast project. This will cover 
 - define highest priority modes for commissioning
 
 ## Invited
+Meeting in Socorro, NM at the AOC. Room 280 is reserved all day. Call in info: ...
+
 Martin, James, Bryan B., Brian G., Sanjay, Chris M., K Scott, Casey, Geoff, Sarah, Paul, Joe L., Shakeh, Michael R., Rich M., Demian, Hichem
 
-AOC Room 280 reserved. Call in info: ...
-
 ## Schedule
+
+All times Mountain.
 
 ### Morning: Define the plan
 - 09:00-09:30 - Proposal summary (what is promised?)
