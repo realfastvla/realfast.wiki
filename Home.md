@@ -1,4 +1,3 @@
-# Home page for the realfast project
 ## Real-time, commensal fast transient survey system at the VLA
 
 (For info on the software used for program 15B-305, see [realfast](http://github.com/caseyjlaw/realfast))
@@ -8,3 +7,8 @@
 - GPU cluster
 - rfpipe: search pipeline
 - [realfast data portal](http://realfast.berkeley.edu)
+
+## Pages
+
+- [Deliverables](https://github.com/realfastvla/realfast/wiki/Deliverables)
+- [Sept 2016 project meeting](https://github.com/realfastvla/realfast/wiki/September-2016-Project-Meeting)
