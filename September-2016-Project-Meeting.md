@@ -9,10 +9,17 @@ End-to-end planning for implementation of the realfast project. This will cover 
  - identify impact on NRAO software
 - define highest priority modes for commissioning
 
-## Invited
-Meeting in Socorro, NM at the AOC. Room 280 is reserved all day. Call in info: ...
+## Logistics
 
-Martin, James, Bryan B., Brian G., Sanjay, Chris M., K Scott, Casey, Geoff, Sarah, Paul, Joe L., Shakeh, Michael R., Rich M., Demian, Hichem
+Meeting in Socorro, NM at the AOC. Room 280 is reserved all day. Call in info:
+```
+Video Hub IP: 192.33.117.12##8110
+Audio Hub: 434-817-6524
+conference phone: 575-835-7175
+regular phone: 575-835-7177
+```
+
+Invitees: Martin, James, Bryan B., Brian G., Sanjay, Chris M., K Scott, Casey, Geoff, Sarah, Paul, Joe L., Shakeh, Michael R., Rich M., Demian, Hichem
 
 ## Schedule
 
@@ -24,6 +31,6 @@ All times Mountain.
 - 11:00-12:00 - Growth and contingency planning (what other resources do/might we need?)
 
 ### Afternoon: Pitch the plan
-- 13:30-15:30 - Architecture and interfaces discussion (James, Martin, K Scott, Rich M., Brian G., Hichem)
+- 13:30-15:30 - Architecture and interfaces discussion (James, Martin, K Scott, Rich M., Brian G., Hichem, Sanjay)
 - 15:30-16:30 - Project management discussion (Chris M., Brian G., Demian, Hichem)
 - 16:30-17:00 - Write up and overflow time
