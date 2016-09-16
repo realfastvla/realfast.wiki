@@ -14,7 +14,7 @@ End-to-end planning for implementation of the realfast project. This will cover 
 Meeting in Socorro, NM at the AOC. Room 280 is reserved all day. Call in info:
 ```
 Video Hub IP: 192.33.117.12##8110
-Audio Hub: 434-817-6524
+Audio Hub: 434-817-6524 **use this**
 conference phone: 575-835-7175
 regular phone: 575-835-7177
 ```
