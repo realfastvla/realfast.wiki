@@ -20,6 +20,7 @@ The realfast proposal was approved for three years from 15 Sept 2016 through 31 
 - Candidate portal (year 1)
  - Review of candidates by team
  - distribution of candidate data to public
+ - (year 3) transfer portal to NRAO
 - alerts (year 3)
  - transient announcements for astronomers
  - support co-observing for astronomers
