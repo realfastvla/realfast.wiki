@@ -1,4 +1,4 @@
-The realfast proposal defined the following deliverables:
+The realfast proposal was approved for three years from 15 Sept 2016 through 31 Aug 2019. That proposal defined the following deliverables:
 
 ## System-wide
 - Fast transient search in real time with 10 minute latency (end of year 2)
@@ -26,16 +26,16 @@ The realfast proposal defined the following deliverables:
  - real-time visualizations for outreach
 
 # Proposed Schedule
-- Year 1 (Oct 2016 - Sept 2017)
+- Year 1 (Oct 2016 - Aug 2017)
  - Purchase and install new servers at VLA (4 months)
  - Integrate realfast system with VLA metadata systems
  - Begin development of candidate portal
-- Year 2 (Oct 2017 - Sept 2018)
+- Year 2 (Oct 2017 - Aug 2018)
  - Add GPUs to cluster
  - Deploy GPU search algorithm
  - Commission commensal search with VLASS
  - Deploy interactive candidate portal
-- Year 3 (Oct 2018 - Sept 2019)
+- Year 3 (Oct 2018 - Aug 2019)
  - Implement public alerts
  - Commission new modes at higher data rates
  - Test periodicity search algorithms
