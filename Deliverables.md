@@ -26,15 +26,19 @@ The realfast proposal was approved for three years from 15 Sept 2016 through 31 
  - support co-observing for astronomers
  - real-time visualizations for outreach
 
-# Proposed Schedule
+# Schedule
 - Year 1 (Oct 2016 - Aug 2017)
- - Purchase and install new servers at VLA (4 months)
- - Integrate realfast system with VLA metadata systems
+ - Implement production of fast and slow data streams in CBE
+ - Define and implement interfaces for realfast system
+  - inputs from MCAF and CBE 
+  - outputs to archive and candidate portal
+ - Deploy new search pipeline on existing CBE
+ - Develop GPU search algorithm
  - Begin development of candidate portal
 - Year 2 (Oct 2017 - Aug 2018)
- - Add GPUs to cluster
+ - Purchase hardware (servers, GPUs, networking, etc) (end of 2017)
  - Deploy GPU search algorithm
- - Commission commensal search with VLASS
+ - Commission commensal search with VLASS 
  - Deploy interactive candidate portal
 - Year 3 (Oct 2018 - Aug 2019)
  - Implement public alerts
