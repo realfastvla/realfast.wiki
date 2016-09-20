@@ -15,4 +15,4 @@
 - [Google Drive](https://drive.google.com/drive/folders/0B7Md1PdoX8joRGdzb1dSM2ZKeTg?usp=sharing)
 
 ## Email
-realfast@googlegroups.com
+[realfast Google Group](https://groups.google.com/forum/#!forum/realfast)
