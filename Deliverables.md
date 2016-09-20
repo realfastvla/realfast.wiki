@@ -1,4 +1,4 @@
-The realfast proposal was approved for three years from 15 Sept 2016 through 31 Aug 2019. That proposal defined the following deliverables:
+The realfast proposal was approved for three years from 15 Sept 2016 through 31 Aug 2019. That proposal defined the deliverables listed below. Note that this list has been updated to reflect the schedule defined after the September 2016 project meeting.
 
 ## System-wide
 - Fast transient search in real time with 10 minute latency (end of year 2)
@@ -7,17 +7,17 @@ The realfast proposal was approved for three years from 15 Sept 2016 through 31 
 
 ## Hardware
 - Cluster
- - 1 head node (512 GB, dual 4-core CPUs; ~$12k; year 1)
- - 32 servers (32 GB, dual 12-core CPUs; ~$5k; year 1)
+ - 1 head node (512 GB, dual 4-core CPUs; ~$12k; year 2)
+ - 32 servers (32 GB, dual 12-core CPUs; ~$5k; year 2)
  - 64 GPUs (nVIdia Titan; 6 GB global memory; year 2)
 - infrastructure
- - Infiniband (52 Gbit; year 1)
- - electrical/hardware upgrades (year 1)
+ - Infiniband (52 Gbit; year 2)
+ - electrical/hardware upgrades (year 2)
 
 ## Software
 - Commensal data product generation (year 1)
 - integration of realfast with VLA metadata and archiving systems (year 1)
-- Candidate portal (year 1)
+- Candidate portal (year 1&2)
  - Review of candidates by team
  - distribution of candidate data to public
  - (year 3) transfer portal to NRAO
@@ -27,7 +27,7 @@ The realfast proposal was approved for three years from 15 Sept 2016 through 31 
  - real-time visualizations for outreach
 
 # Schedule
-- Year 1 (Oct 2016 - Aug 2017)
+- Year 1 (Sept 2016 - Aug 2017)
  - Implement production of fast and slow data streams in CBE
  - Define and implement interfaces for realfast system
   - inputs from MCAF and CBE 
