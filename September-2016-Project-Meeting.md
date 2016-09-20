@@ -34,3 +34,6 @@ All times Mountain.
 - 13:30-15:30 - Architecture and interfaces discussion (James, Martin, K Scott, Rich M., Brian G., Hichem, Sanjay)
 - 15:30-16:30 - Project management discussion (Chris M., Brian G., Demian, Hichem)
 - 16:30-17:00 - Write up and overflow time
+
+## Minutes
+https://drive.google.com/open?id=1sVUEs7_nO9kfFOml7mkK1W6e034KBGJu64Qsl_CxnZg
